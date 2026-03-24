@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.menubar {
+    background-color: #1f2937;
+    font-family: 'Roboto';
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 50px;
+    padding: 10px 0;
+    color: #f9faf8;
+    font-size: 24px;
+}
+
+.menu-link {
+    display: flex;
+    gap: 15px;
+}
+
+.menu-link a {
+    text-decoration: none;
+    text-decoration: underline;
+    color: #f9faf8;
+    opacity:0.60;
+    font-size: 18px;
+}
+
+.page1 {
+    background-color: #1f2937;
+    font-family: 'Roboto';
+    align-items: center;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 130px;
+    gap: 50px;
+}
+
+.teks {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.page1 h3 {
+    font-size: 48px;
+    color: #f9faf8;
+}
+
+.page1 p {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.page1 img {
+    border-radius: 25px;
+    border: 5px solid #e5e7eb;
+    width: 555px;
+    max-width: 100%;
+    height: auto;
+}
+
+.page2 {
+    
+    color: #1f2937;
+    font-family: 'Roboto';
+    align-items: center;
+    text-align: center;
+    font-size: 36px;
+    padding: 50px;
+    justify-content: space-between;
+}
+
+.ft {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    justify-content: space-between;
+    padding: 60px 130px;
+    gap: 50px;
+}
+
+.ft img {
+    width: 211px;
+    height: 100%;
+    border: 5px solid #1f2937;
+    border-radius: 25px;
+}
+
+.page3 {
+    background-color: #e5e7eb;
+    font-family: 'Roboto';
+    align-items: center;
+    padding: 155px;
+    justify-content: space-between;
+}
+
+.page3 h3 {
+    font-style: italic;
+    color: #1f2937;
+    font-weight: 300;
+    font-size: 36px;
+}
+
+.page3 p {
+    color: #1f2937;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.page4 {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    font-family: 'Roboto';
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+    justify-content: space-between;
+    gap: 50px;
+}
